@@ -4,8 +4,8 @@ go 1.26.4
 
 require (
 	github.com/gloo-foo/cmd-basename v0.1.27
-	github.com/spf13/afero v1.15.0
-	github.com/urfave/cli/v3 v3.11.0
+	github.com/spf13/afero v1.16.1
+	github.com/urfave/cli/v3 v3.14.0
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 require (
 	github.com/destel/rill v0.8.1 // indirect
 	github.com/gloo-foo/cli v0.1.27
-	golang.org/x/text v0.40.0 // indirect
+	golang.org/x/text v0.42.0 // indirect
 )
