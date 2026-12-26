@@ -1,7 +1,7 @@
 github.com/destel/rill v0.8.1 h1:tJTit7kljOy2i2kqP4zHG1dUA452VpMK/myYRy5SY28=
 github.com/destel/rill v0.8.1/go.mod h1:srKuXzvGqINUEGYR5b/iwvW+L9/S35RxVHWGYbXNoO4=
-github.com/gloo-foo/cli v0.2.0 h1:idzeZ2nNTIxJTPAMmIHQPScP4zUACroDeZF7izrwkuc=
-github.com/gloo-foo/cli v0.2.0/go.mod h1:HLXUhyyAZDaCRK5x0Y7QOAhBMMf/XDh2kaOR8L9lAVQ=
+github.com/gloo-foo/cli v0.3.0 h1:5Iksf062dw1uRK1dVTvGxRGCccNJ7cv1WxUhSKaNBjg=
+github.com/gloo-foo/cli v0.3.0/go.mod h1:DC/3VnQu/6dGZVkWw4K3bHmYq+JXV7PrOUqWQmQ2nh0=
 github.com/gloo-foo/cmd-basename v0.2.0 h1:dLwW9U3GRcUM2KpsFCnPH/K4jcpN0gHYzQ89Eveb4+0=
 github.com/gloo-foo/cmd-basename v0.2.0/go.mod h1:iIfofe0YwcVD/w4xF5SMvkpRc3VOjWPuTqRIcI6uwDo=
 github.com/gloo-foo/fn v0.1.22 h1:wAxEM7flRVXxOUy+sLbs7R6J6icUS0XD7Lu5aXysYjw=
