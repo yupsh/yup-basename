@@ -6,7 +6,7 @@
 #                   `basename` for the same operands and flags.
 # assert WANT ARGS...  — yup-basename must produce WANT exactly (used where no
 #                   reference comparison is meaningful).
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
@@ -59,15 +59,8 @@ parity --multiple /a/b /c/d /e/f
 parity -s .txt a.txt /b/c.txt
 parity --suffix .log /var/log/app.log /tmp/run.log
 
-# -z/--zero: NUL-terminated records (compared verbatim, no shell trimming).
-zours=$(yup-basename -az /x/y /p/q | od -An -c)
-zgnu=$(basename -az /x/y /p/q | od -An -c)
-if [ "$zours" = "$zgnu" ]; then
-  printf 'ok    parity  basename -az /x/y /p/q (NUL)\n'
-else
-  printf 'FAIL  parity  basename -az /x/y /p/q (NUL)\n        gnu:  %s\n        ours: %s\n' "$zgnu" "$zours"
-  fails=$((fails + 1))
-fi
+# Documented divergence: -z is not a flag of yup-basename.
+assert '' -z /x/y
 
 if [ "$fails" -ne 0 ]; then
   printf '\n%s check(s) failed\n' "$fails"
